@@ -1,0 +1,15 @@
+<!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
+<idea-plugin>
+    <id>dev.spearkkk.simhae</id>
+    <name>simhae</name>
+    <vendor>spearkkk</vendor>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <themeProvider id="7660995b-eeae-5192-b0b6-b49afcd51949" path="/theme/simhae.theme.json"/>
+        <themeProvider id="885d8208-1b17-5bc5-8f51-d236aca5e414" path="/theme/simhae-hadal.theme.json"/>
+        <themeProvider id="8e843e41-b16d-56c7-b9c2-759d8b9607df" path="/theme/simhae-pelagic.theme.json"/>
+        <themeProvider id="3d807c4c-ce35-5fcd-965e-04b021a2a523" path="/theme/simhae-benthic.theme.json"/>
+    </extensions>
+</idea-plugin>
