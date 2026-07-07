@@ -767,7 +767,7 @@
         <option name="DELETED_TEXT_ATTRIBUTES">
             <value>
                 <option name="FOREGROUND" value="7896cc" />
-                <option name="EFFECT_COLOR" value="ff335b" />
+                <option name="EFFECT_COLOR" value="c47a72" />
                 <option name="EFFECT_TYPE" value="3" />
             </value>
         </option>
@@ -780,7 +780,7 @@
         <option name="DIFF_CONFLICT">
             <value>
                 <option name="BACKGROUND" value="1c3a50" />
-                <option name="ERROR_STRIPE_COLOR" value="ff335b" />
+                <option name="ERROR_STRIPE_COLOR" value="c47a72" />
             </value>
         </option>
         <option name="DIFF_DELETED">
@@ -792,13 +792,13 @@
         <option name="DIFF_INSERTED">
             <value>
                 <option name="BACKGROUND" value="142c3e" />
-                <option name="ERROR_STRIPE_COLOR" value="00e08a" />
+                <option name="ERROR_STRIPE_COLOR" value="68be92" />
             </value>
         </option>
         <option name="DIFF_MODIFIED">
             <value>
-                <option name="BACKGROUND" value="0a4d59" />
-                <option name="ERROR_STRIPE_COLOR" value="00e4f0" />
+                <option name="BACKGROUND" value="1c3a50" />
+                <option name="ERROR_STRIPE_COLOR" value="50c4c0" />
             </value>
         </option>
         <option name="DJANGO_FILTER">
@@ -898,7 +898,7 @@
         </option>
         <option name="EXECUTIONPOINT_ATTRIBUTES">
             <value>
-                <option name="BACKGROUND" value="064b36" />
+                <option name="BACKGROUND" value="142c3e" />
             </value>
         </option>
         <option name="Enum name">
@@ -1422,7 +1422,7 @@
         </option>
         <option name="JSP_SCRIPTING_BACKGROUND">
             <value>
-                <option name="FOREGROUND" value="a7dce4" />
+                <option name="FOREGROUND" value="d6e2e8" />
             </value>
         </option>
         <option name="KOTLIN_ANNOTATION">
@@ -1478,7 +1478,7 @@
         <option name="LESS_VARIABLE" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
         <option name="LINE_FULL_COVERAGE">
             <value>
-                <option name="BACKGROUND" value="064b36" />
+                <option name="BACKGROUND" value="142c3e" />
             </value>
         </option>
         <option name="LINE_NONE_COVERAGE">
@@ -1489,7 +1489,7 @@
         </option>
         <option name="LINE_PARTIAL_COVERAGE">
             <value>
-                <option name="BACKGROUND" value="0a4d59" />
+                <option name="BACKGROUND" value="1c3a50" />
             </value>
         </option>
         <option name="LOG_ERROR_OUTPUT">
@@ -1529,7 +1529,7 @@
         <option name="MAKO.SUBSTITUTION" baseAttributes="DEFAULT_TEMPLATE_LANGUAGE_COLOR" />
         <option name="MARKDOWN.AUTO_LINK">
             <value>
-                <option name="FOREGROUND" value="ff335b" />
+                <option name="FOREGROUND" value="c47a72" />
             </value>
         </option>
         <option name="MARKDOWN.BULLET_LIST">
@@ -1569,27 +1569,27 @@
         </option>
         <option name="MARKDOWN.IMAGE">
             <value>
-                <option name="FOREGROUND" value="ff335b" />
+                <option name="FOREGROUND" value="c47a72" />
             </value>
         </option>
         <option name="MARKDOWN.MAIL_LINK">
             <value>
-                <option name="FOREGROUND" value="ff335b" />
+                <option name="FOREGROUND" value="c47a72" />
             </value>
         </option>
         <option name="MARKDOWN.REFERENCE">
             <value>
-                <option name="FOREGROUND" value="ff335b" />
+                <option name="FOREGROUND" value="c47a72" />
             </value>
         </option>
         <option name="MARKDOWN.REFERENCE_IMAGE">
             <value>
-                <option name="FOREGROUND" value="ff335b" />
+                <option name="FOREGROUND" value="c47a72" />
             </value>
         </option>
         <option name="MARKDOWN.REFERENCE_LINK">
             <value>
-                <option name="FOREGROUND" value="ff335b" />
+                <option name="FOREGROUND" value="c47a72" />
             </value>
         </option>
         <option name="MARKDOWN.TEXT">
@@ -3187,7 +3187,7 @@
         </option>
         <option name="TAPESTRY_COMPONENT_TAG">
             <value>
-                <option name="FOREGROUND" value="a7dce4" />
+                <option name="FOREGROUND" value="d6e2e8" />
                 <option name="FONT_TYPE" value="1" />
             </value>
         </option>
@@ -3371,7 +3371,7 @@
         <option name="org.rust.TYPE_PARAMETER" baseAttributes="DEFAULT_IDENTIFIER" />
         <option name="osmorc.headerName">
             <value>
-                <option name="FOREGROUND" value="a7dce4" />
+                <option name="FOREGROUND" value="d6e2e8" />
                 <option name="FONT_TYPE" value="1" />
             </value>
         </option>
