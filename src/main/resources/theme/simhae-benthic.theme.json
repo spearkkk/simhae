@@ -100,7 +100,7 @@
     },
     "Counter": {
       "foreground": "primaryBackground",
-      "background": "#62bc8a"
+      "background": "#68be92"
     },
     "CheckBoxMenuItem": {
       "acceleratorSelectionForeground": "accentColor"
@@ -110,7 +110,7 @@
       "ArrowButton": {
         "background": "secondaryBackground",
         "nonEditableBackground": "secondaryBackground",
-        "disabledIconColor": "#4a7080",
+        "disabledIconColor": "#4a6e86",
         "iconColor": "secondaryAccentColor"
       },
       "selectionBackground": "secondaryAccentColor",

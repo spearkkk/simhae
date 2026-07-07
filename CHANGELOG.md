@@ -4,6 +4,12 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Synced IntelliJ editor colors with the Neovim Simhae theme.
+- Made `simhae` use the active Neovim `pelagic` variant and exposed `simhae trench` as the trench variant.
+
+
 ## [1.0.0] - 2026-07-06
 
 ### Added
